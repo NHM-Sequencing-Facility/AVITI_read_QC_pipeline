@@ -1,7 +1,6 @@
 ---
 title: "SOP: Running the AVITI Read QC Pipeline"
 author: "Dan Parsons @NHMUK"
-date: "`01.10.2026`"
 ---
 
 | Version | Date | Author | Changes |
